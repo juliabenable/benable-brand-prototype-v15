@@ -1,6 +1,11 @@
 /* ============================================================
    Thank You Postcard feature — modal, postcard renderers, send animation
    ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&display=swap');
+
+/* Shared handwriting font for thank-you notes + the Katie note. Swap the
+   first family here to change the handwriting everywhere at once. */
+:root { --hand-font: 'Kalam', 'Caveat', 'Bradley Hand', cursive, system-ui; }
 
 /* ---------- Say Thanks button on each content-post-card ---------- */
 .say-thanks-overlay {
@@ -167,7 +172,7 @@
 .thanks-modal__field textarea,
 .thanks-modal__field input {
   width: 100%;
-  font-family: 'Caveat', 'Bradley Hand', cursive, system-ui;
+  font-family: var(--hand-font);
   font-size: 18px;
   line-height: 1.3;
   border: 1px solid #ebebeb;
@@ -353,7 +358,7 @@
 }
 .pc-polaroid__caption {
   margin-top: 16px;
-  font-family: 'Caveat', 'Bradley Hand', cursive, system-ui;
+  font-family: var(--hand-font);
   font-size: 22px;
   text-align: center;
   color: #2a2a2a;
@@ -361,7 +366,7 @@
   padding: 0 6px;
 }
 .pc-polaroid__signoff {
-  font-family: 'Caveat', 'Bradley Hand', cursive, system-ui;
+  font-family: var(--hand-font);
   font-size: 16px;
   color: #888;
   text-align: center;
@@ -513,7 +518,7 @@
 }
 .pc-vintage__body {
   padding: 6px 22px 14px;
-  font-family: 'Caveat', 'Bradley Hand', cursive, system-ui;
+  font-family: var(--hand-font);
   font-size: 20px;
   color: #5a3a4a;
   line-height: 1.2;
@@ -952,7 +957,7 @@
 .hub-field { display: flex; flex-direction: column; gap: 5px; }
 .hub-field > span { font-size: 12px; font-weight: 600; color: #6b7280; text-transform: uppercase; letter-spacing: .05em; }
 .hub-field textarea, .hub-field input {
-  font-family: 'Caveat', 'Bradley Hand', cursive, system-ui;
+  font-family: var(--hand-font);
   font-size: 17px; line-height: 1.3;
   border: 1px solid #ebebeb; border-radius: 8px;
   padding: 10px 12px; background: #fdfcfb; color: #1a1a1a;
